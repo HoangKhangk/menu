@@ -202,6 +202,7 @@ const MENU_DATA = {
   ],
   toppings: [
     { name: 'Thạch phô mai tươi', price: 5000 },
+    { name: 'Khúc bạch', price: 5000 },
     { name: 'Thạch củ năng', price: 5000 },
     { name: 'Thạch củ dừa', price: 5000 },
     { name: 'Thạch dừa', price: 5000 },
@@ -462,6 +463,8 @@ function renderMenu() {
         </div>
       ` : '';
 
+      const isPriced = t.name.toLowerCase().includes('phô mai tươi') || t.name.toLowerCase().includes('khúc bạch');
+
       return `
         <div class="topping-display-card highlight">
           <div class="topping-image-frame" style="${imgStyle}">
@@ -469,7 +472,7 @@ function renderMenu() {
             ${editOverlayHTML}
           </div>
           <span class="top-name">${t.name}</span>
-          <span class="top-price">+${formatVND(t.price)}</span>
+          ${isPriced ? `<span class="top-price">+${formatVND(t.price)}</span>` : ''}
         </div>
       `;
     }).join('');
@@ -493,7 +496,7 @@ function renderToppingSection() {
     menuItemsGrid.innerHTML = `
       <div class="topping-header-info">
         <h3>🍮 Danh Sách Toppings Nhà Làm</h3>
-        <p>Đồng giá +5.000đ/loại thêm vào trà sữa hoặc hồng trà để tăng thêm vị ngon bùi béo.</p>
+        <p>Thêm toppings hấp dẫn vào thức uống (Riêng Phô mai tươi & Khúc bạch +5.000đ/loại).</p>
       </div>
       <div class="empty-state">
         <div class="empty-icon">🔍</div>
@@ -516,6 +519,8 @@ function renderToppingSection() {
       </div>
     ` : '';
 
+    const isPriced = t.name.toLowerCase().includes('phô mai tươi') || t.name.toLowerCase().includes('khúc bạch');
+
     return `
       <div class="topping-display-card highlight padding-large">
         <div class="topping-image-frame large" style="${imgStyle}">
@@ -524,7 +529,7 @@ function renderToppingSection() {
         </div>
         <div class="topping-info-col">
           <span class="top-name-bold">${t.name}</span>
-          <span class="top-price-badge">+${formatVND(t.price)}</span>
+          ${isPriced ? `<span class="top-price-badge">+${formatVND(t.price)}</span>` : ''}
         </div>
       </div>
     `;
@@ -533,7 +538,7 @@ function renderToppingSection() {
   menuItemsGrid.innerHTML = `
     <div class="topping-header-info">
       <h3>🍮 Danh Sách Toppings Nhà Làm</h3>
-      <p>Đồng giá +5.000đ/loại thêm vào trà sữa hoặc hồng trà để tăng thêm vị ngon bùi béo.</p>
+      <p>Thêm toppings hấp dẫn vào thức uống (Riêng Phô mai tươi & Khúc bạch +5.000đ/loại).</p>
     </div>
     <div class="toppings-display-grid">
       ${toppingsHTML}
