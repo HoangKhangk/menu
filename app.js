@@ -17,7 +17,7 @@ const MENU_DATA = {
       categoryId: 'hong-tra',
       name: 'Hồng Trà Không',
       description: 'Hồng trà nguyên bản thanh mát, đậm vị trà.',
-      prices: { S: 5000, M: 10000, L: 15000 },
+      prices: { S: 5000, M: 10000, L: 15000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: 'img/hongtra.jpg'
     },
 
@@ -26,7 +26,7 @@ const MENU_DATA = {
       categoryId: 'hong-tra',
       name: 'Hồng Trà Tắc',
       description: 'Vị chua dịu ngọt của tắc tươi hòa quyện cùng hồng trà truyền thống.',
-      prices: { M: 10000, L: 15000 },
+      prices: { M: 10000, L: 15000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: 'img/hongtra.jpg'
     },
     {
@@ -34,7 +34,7 @@ const MENU_DATA = {
       categoryId: 'hong-tra',
       name: 'Hồng Trà Tắc Mật Ong',
       description: 'Nâng cấp ngọt ngào của hồng trà tắc bổ sung thêm mật ong rừng thơm nhẹ.',
-      prices: { S: 12000, M: 15000, L: 20000 },
+      prices: { S: 12000, M: 15000, L: 20000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: 'img/hongtra.jpg'
     },
 
@@ -44,7 +44,7 @@ const MENU_DATA = {
       categoryId: 'tra-sua',
       name: 'Trà Sữa Truyền Thống',
       description: 'Trà sữa đậm vị béo thơm, chuẩn công thức nhà làm.',
-      prices: { S: 10000, M: 15000, L: 20000 },
+      prices: { S: 10000, M: 15000, L: 20000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: 'img/1784404965624_6210007033450547054_6210007033450547054_6574ad84ff783e1a9d5274aa03142dd4.jpg'
     },
     {
@@ -52,7 +52,7 @@ const MENU_DATA = {
       categoryId: 'tra-sua',
       name: 'Trà Sữa Thái Xanh',
       description: 'Trà sữa Thái xanh mát, dậy mùi thơm của trà xanh Thái thảo mộc.',
-      prices: { S: 12000, M: 15000, L: 20000 },
+      prices: { S: 12000, M: 15000, L: 20000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: 'img/1784404965657_6210007033450547054_6210007033450547054_a6f75b92533bb7e725e461c084911766.jpg'
     },
     {
@@ -60,7 +60,7 @@ const MENU_DATA = {
       categoryId: 'tra-sua',
       name: 'Trà Sữa Thái Đỏ',
       description: 'Trà sữa Thái đỏ thơm nồng nàn đặc trưng, ngọt béo dịu dàng.',
-      prices: { S: 12000, M: 15000, L: 20000 },
+      prices: { S: 12000, M: 15000, L: 20000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: ''
     },
     {
@@ -68,7 +68,7 @@ const MENU_DATA = {
       categoryId: 'tra-sua',
       name: 'Trà Sữa Lài',
       description: 'Vị trà lài thanh thoát kết hợp với sữa béo ngậy cực cuốn.',
-      prices: { S: 12000, M: 15000, L: 20000 },
+      prices: { S: 12000, M: 15000, L: 20000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: 'img/trasuavai.jpg'
     },
     {
@@ -86,7 +86,7 @@ const MENU_DATA = {
       categoryId: 'luc-tra',
       name: 'Lục Trà Lài',
       description: 'Lục trà hương lài thanh khiết, nhẹ nhàng.',
-      prices: { S: 5000, M: 10000, L: 15000 },
+      prices: { S: 5000, M: 10000, L: 15000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: 'img/1784404965744_6210007033450547054_6210007033450547054_6ce39e4e3944a107de4cef7a31d8427c.jpg'
     },
     {
@@ -94,7 +94,7 @@ const MENU_DATA = {
       categoryId: 'luc-tra',
       name: 'Lục Trà Chanh',
       description: 'Lục trà thơm nồng kết hợp nước cốt chanh tươi sảng khoái.',
-      prices: { M: 10000, L: 15000 },
+      prices: { M: 10000, L: 15000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: ''
     },
     {
@@ -102,7 +102,7 @@ const MENU_DATA = {
       categoryId: 'luc-tra',
       name: 'Lục Trà Chanh Mật Ong',
       description: 'Lục trà chanh hòa quyện mật ong ấm áp, ngọt dịu tốt cho sức khỏe.',
-      prices: { S: 12000, M: 15000, L: 20000 },
+      prices: { S: 12000, M: 15000, L: 20000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: ''
     },
 
@@ -170,7 +170,7 @@ const MENU_DATA = {
       categoryId: 'soda',
       name: 'Soda / Hồng Trà / Trà Sữa Hương',
       description: 'Chọn hương vị trái cây yêu thích của bạn để pha chế cùng Soda, Hồng trà hoặc Trà sữa.',
-      prices: { S: 12000, M: 15000, L: 20000 },
+      prices: { S: 12000, M: 15000, L: 20000, 'M Full Topping': 20000, 'L Full Topping': 30000 },
       image: 'img/1784404965799_6210007033450547054_6210007033450547054_036ddffd77381b0633e0acde53f8c481.jpg',
       hasFlavors: true
     },
@@ -219,6 +219,7 @@ const MENU_DATA = {
     }
   ],
   toppings: [
+    { name: 'Bánh flan (1 cái)', price: 5000 },
     { name: 'Thạch phô mai tươi', price: 5000 },
     { name: 'Khúc bạch', price: 5000 },
     { name: 'Thạch củ năng', price: 5000 },
@@ -233,37 +234,36 @@ const MENU_DATA = {
     { name: 'Thạch trái cây', price: 5000 },
     { name: 'Thạch sương sáo', price: 5000 },
     { name: 'Thạch táo', price: 5000 },
-    { name: 'Thạch trà xanh', price: 5000 },
+    { name: 'Khoai dẻo', price: 5000 },
     { name: 'Thạch bi táo', price: 5000 },
     { name: 'Thạch nho', price: 5000 },
     { name: 'Thạch dai dòn', price: 5000 },
     { name: 'Thạch cá', price: 5000 },
+    { name: 'Thủy tinh', price: 5000 },
     { name: 'Pudding trứng', price: 5000 }
   ],
   flavors: [
     'Dâu', 'Nho', 'Vải', 'Kiwi', 'Táo', 'Đào', 'Xoài', 'Việt quất',
     'Bạc hà', 'Ổi xá lị', 'Dưa lưới', 'Mật ong', 'Nhiệt đới',
-    'Mãng cầu', 'Đào dầm', 'Dưa hấu', 'Me / Chuối', 'Chanh dây',
-    'Sầu riêng', 'Phúc bồn tử'
+    'Mãng cầu', 'Đào dầm', 'Dưa hấu', 'Me / Chuối',
+    'Sầu riêng'
   ],
   snackOptions: [
-    'Sa tế siêu cay', 'Sốt me', 'Dẻo chấm muối nhuyễn',
-    'Xí muội', 'Bánh tráng tỏi', 'Phô mai cay'
+    'Bánh tráng tỏi',
+    'Bánh tráng xike',
+    'Sate siêu cay',
+    'Chấm sương'
   ]
 };
 
 // Trạng thái ứng dụng
 let currentCategory = 'all';
 let searchQuery = '';
-let editMode = false;
-let currentTargetItemId = '';
 
 // Lấy các phần tử DOM
 const categoriesContainer = document.getElementById('categories-container');
 const menuItemsGrid = document.getElementById('menu-items-grid');
 const searchInput = document.getElementById('search-input');
-const editModeToggle = document.getElementById('edit-mode-toggle');
-const imageUploader = document.getElementById('image-uploader');
 
 // Hộp thoại Toast thông báo
 function showToast(message) {
@@ -400,7 +400,7 @@ function renderMenu() {
         extraHTML = `
           <div class="extra-menu-details">
             <button class="toggle-flavors-btn" onclick="toggleExtraCollapse(this)">
-              Xem danh sách 20 hương vị đồng giá <span>▼</span>
+              Xem danh sách 18 hương vị đồng giá <span>▼</span>
             </button>
             <div class="flavors-badges-grid collapse">
               ${MENU_DATA.flavors.map(f => `<span class="flavor-badge">${f}</span>`).join('')}
@@ -428,19 +428,11 @@ function renderMenu() {
         : (item.image ? `background-image: url('${item.image}'); background-size: cover; background-position: center;` : '');
       const imgClass = (hasSavedImg || item.image) ? '' : `default-gradient-${item.categoryId}`;
 
-      const editOverlayHTML = editMode ? `
-        <div class="image-edit-overlay" onclick="triggerImageUpload('${item.id}', event)">
-          <div class="edit-camera-icon">📷</div>
-          <span>Sửa ảnh</span>
-        </div>
-      ` : '';
-
       return `
         <div class="menu-card">
           <div class="menu-card-layout">
             <div class="menu-card-image ${imgClass}" style="${imgStyle}">
               ${(hasSavedImg || item.image) ? '' : '<span class="default-emoji">' + getCategoryEmoji(item.categoryId) + '</span>'}
-              ${editOverlayHTML}
             </div>
             
             <div class="menu-card-details">
@@ -473,12 +465,10 @@ function renderMenu() {
     const toppingWrapper = document.createElement('div');
     toppingWrapper.className = 'toppings-display-grid';
     toppingWrapper.innerHTML = toppingsToRender.map((t) => {
-      const isPriced = t.name.toLowerCase().includes('phô mai tươi') || t.name.toLowerCase().includes('khúc bạch');
-
       return `
         <div class="topping-display-card highlight">
           <span class="top-name">${t.name}</span>
-          ${isPriced ? `<span class="top-price">+${formatVND(t.price)}</span>` : ''}
+          <span class="top-price">+${formatVND(t.price)}</span>
         </div>
       `;
     }).join('');
@@ -508,7 +498,7 @@ function renderToppingSection() {
     menuItemsGrid.innerHTML = `
       <div class="topping-header-info">
         <h3>🍮 Danh Sách Toppings Nhà Làm</h3>
-        <p>Thêm toppings hấp dẫn vào thức uống (Riêng Phô mai tươi & Khúc bạch +5.000đ/loại).</p>
+        <p>Thêm toppings hấp dẫn vào thức uống (Đồng giá +5.000đ/phần).</p>
       </div>
       <div class="empty-state">
         <div class="empty-icon">🔍</div>
@@ -519,13 +509,11 @@ function renderToppingSection() {
   }
 
   const toppingsHTML = filteredToppings.map((t) => {
-    const isPriced = t.name.toLowerCase().includes('phô mai tươi') || t.name.toLowerCase().includes('khúc bạch');
-
     return `
       <div class="topping-display-card highlight padding-large">
         <div class="topping-info-col">
           <span class="top-name-bold">${t.name}</span>
-          ${isPriced ? `<span class="top-price-badge">+${formatVND(t.price)}</span>` : ''}
+          <span class="top-price-badge">+${formatVND(t.price)}</span>
         </div>
       </div>
     `;
@@ -534,20 +522,13 @@ function renderToppingSection() {
   menuItemsGrid.innerHTML = `
     <div class="topping-header-info">
       <h3>🍮 Danh Sách Toppings Nhà Làm</h3>
-      <p>Thêm toppings hấp dẫn vào thức uống (Riêng Phô mai tươi & Khúc bạch +5.000đ/loại).</p>
+      <p>Thêm toppings hấp dẫn vào thức uống (Đồng giá +5.000đ/phần).</p>
     </div>
     <div class="toppings-display-grid">
       ${toppingsHTML}
     </div>
   `;
 }
-
-// Trigger tải ảnh lên
-window.triggerImageUpload = function (itemId, event) {
-  event.stopPropagation();
-  currentTargetItemId = itemId;
-  imageUploader.click();
-};
 
 // Ẩn hiện danh sách hương vị
 window.toggleExtraCollapse = function (btn) {
@@ -565,66 +546,6 @@ window.toggleExtraCollapse = function (btn) {
 document.addEventListener('DOMContentLoaded', () => {
   initCategories();
   renderMenu();
-
-  // Sự kiện nút gạt Chế độ sửa ảnh
-  editModeToggle.addEventListener('change', (e) => {
-    editMode = e.target.checked;
-    renderMenu();
-    if (editMode) {
-      showToast('Đã bật chế độ sửa ảnh. Hãy nhấn biểu tượng máy ảnh trên món để tải ảnh lên!');
-    } else {
-      showToast('Đã tắt chế độ sửa ảnh.');
-    }
-  });
-
-  // Sự kiện khi chọn tệp ảnh để tải lên
-  imageUploader.addEventListener('change', (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-
-    if (!file.type.startsWith('image/')) {
-      showToast('Vui lòng chọn tệp tin hình ảnh!');
-      return;
-    }
-
-    // Đọc ảnh và đổi kích thước (để tối ưu localStorage dung lượng 5MB)
-    const reader = new FileReader();
-    reader.onload = function (evt) {
-      const img = new Image();
-      img.onload = function () {
-        // Vẽ canvas để nén ảnh thành kích thước vuông 250x250px cho gọn nhẹ
-        const canvas = document.createElement('canvas');
-        const ctx = canvas.getContext('2d');
-        const size = 250;
-        canvas.width = size;
-        canvas.height = size;
-
-        // Vẽ ảnh căn giữa, cắt vuông (crop)
-        const scale = Math.max(size / img.width, size / img.height);
-        const w = img.width * scale;
-        const h = img.height * scale;
-        const x = (size - w) / 2;
-        const y = (size - h) / 2;
-
-        ctx.drawImage(img, x, y, w, h);
-
-        // Xuất Base64 dạng JPEG nén chất lượng 0.7
-        try {
-          const compressedBase64 = canvas.toDataURL('image/jpeg', 0.7);
-          localStorage.setItem(`menu-img-${currentTargetItemId}`, compressedBase64);
-          showToast('Tải lên ảnh thành công!');
-          renderMenu();
-        } catch (error) {
-          showToast('Ảnh quá lớn, vui lòng chọn ảnh khác nhẹ hơn!');
-        }
-      };
-      img.src = evt.target.result;
-    };
-    reader.readAsDataURL(file);
-
-    // Reset uploader để chọn lại cùng một ảnh lần sau nếu cần
-    imageUploader.value = '';
-  });
 
   // Tìm kiếm sự kiện
   searchInput.addEventListener('input', (e) => {
